@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="https://gifsec.com/wp-content/uploads/2022/12/under-construction-gif-2.gif"
+    src="https://gifsec.com/wp-content/uploads/2022/12/under-construction-gif-8.gif"
     width="300"
     alt="Under construction"
   />
