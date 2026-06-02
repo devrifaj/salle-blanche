@@ -67,7 +67,7 @@
 | ------------- | ---------------------------------------------------------------------- |
 | Live demo     | [Available](https://salle-blanche-restraint.vercel.app/)               |
 | Source code   | Coming soon                                                            |
-| Documentation | Coming soon                                                            |
+| Documentation | [Available](https://docs.google.com/document/d/17_NlmzaRdDE6VjaNKy16U4EYjefTygW4_Qdrl-8oD5Q/edit?usp=sharing)                                                            |
 | Setup guide   | Coming soon                                                            |
 
 ---
