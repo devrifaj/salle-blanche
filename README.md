@@ -1,10 +1,8 @@
-<p align="center">
-  <img
-    src="https://gifsec.com/wp-content/uploads/2022/12/under-construction-gif-8.gif"
-    width="300"
+<img
+    src="https://ik.imagekit.io/wqzwt33hq/salle-blanche.png"
+    width="1000"
     alt="Under construction"
   />
-</p>
 
 <h1 align="center">Salle Blanche</h1>
 
@@ -28,6 +26,14 @@
 <p align="center">
   <strong>This repository is unfinished and currently under construction.</strong><br />
   Full source code, documentation, and setup instructions will be published here soon.
+</p>
+
+<p align="center">
+  <img
+    src="https://gifsec.com/wp-content/uploads/2022/12/under-construction-gif-8.gif"
+    width="300"
+    alt="Under construction"
+  />
 </p>
 
 <p align="center">
